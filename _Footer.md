@@ -89,7 +89,7 @@
 | Main reason | Reduces manual effort and provides convenient cleaning |
 | Main parts | Arduino, DC motor, rotating scrubber, water pump, soap tank and nozzles |
 | Main goal | Clean bottles efficiently with less manual effort |
-| Future improvement | Add automatic pump control and adjustable cleaning time |
+| Future improvement | Add automatic pump control and adjustable cleaning time 
 
 
 
